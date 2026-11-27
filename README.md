@@ -1,9 +1,5 @@
 # Mini Proyecto: Higher Order Functions en Criptografía
 
-**Asignatura:** Programación Funcional y Reactiva
-**Lenguaje:** Scala (2.13 o 3)
-**Entrega:** Semana 8
-
 ## 1. Objetivos
 
 - Aplicar funciones de orden superior (*Higher Order Functions*).
